@@ -1,0 +1,11 @@
+# Ignore data files
+data/
+*.csv
+
+# Ignore trained models
+models/
+*.pkl
+
+# Ignore python caches
+__pycache__/
+.ipynb_checkpoints/
